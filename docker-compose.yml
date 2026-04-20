@@ -1,0 +1,19 @@
+services:
+  nats:
+    image: nats:2.10-alpine
+    command: ["-js", "-m", "8222"]
+    ports:
+      - "4222:4222"
+      - "8222:8222"
+
+  backend:
+    build:
+      context: ./backend
+    environment:
+      - NATS_URL=nats://nats:4222
+      - SERVICE_NAME=backend
+      - LOG_LEVEL=info
+    depends_on:
+      - nats
+    ports:
+      - "3000:3000"
