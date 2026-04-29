@@ -1,1 +1,1 @@
-placeholder for long replies by ai, that will be broken into parts and notes of any type by the ai for itself. 
+placeholder for long replies by ai

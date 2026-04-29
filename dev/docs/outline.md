@@ -23,6 +23,8 @@ version: v0.001
 
 # project outline
 
+This is the backbone for reading binabase knowledge base files and create logical coherent comprehensive responses in natural language, with the ability to solve complex multi stage inter-dependent and multi faceted problems in parallel. 
+
 Node.js backend skeleton for a NATS-based, Docker-orchestrated system with “serverless” modules (each module runs as its own container and communicates over NATS).
 
 ## What’s included (skeleton)
