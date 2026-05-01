@@ -1,19 +1,16 @@
-- [ ] 1. Review `dev/ai/instructions.md` (rephrased) and confirm it is correct.
-- [ ] 2. Confirm project naming: use `binabase` everywhere (not binbase/binbrain).
-- [ ] 3. Decide GitHub setup approach for `pashute/binbase` (recommended: create repo in GitHub UI, then push from local).
-- [ ] 4. Create the GitHub repo `pashute/binbase`.
-- [ ] 5. Create GitHub Project issues (at least one “bootstrap skeleton” issue).
-- [ ] 6. Choose Gitflow feature branch name for the bootstrap issue.
-- [ ] 7. Initialize git locally in `c:/dev/binabase` (if not already initialized).
-- [ ] 8. Add remote `origin` pointing to the GitHub repo.
-- [ ] 9. Create and switch to the Gitflow feature branch.
-- [ ] 10. Start local NATS server via Docker Compose (`docker compose up -d nats`).
-- [ ] 11. Install backend dependencies (`backend/` -> `npm install`).
-- [ ] 12. Run TDD tests (`backend/` -> `npm test`).
-- [ ] 13. Run BDD tests (`backend/` -> `npm run bdd`).
-- [ ] 14. Run backend dev mode (`backend/` -> `npm run dev`).
-- [ ] 15. Decide whether the backend should also expose an HTTP API (yes/no) for health checks and admin actions.
-- [ ] 16. Define the first “serverless module” container under `modules/` (name + responsibilities + NATS subjects).
-- [ ] 17. When ready: request a commit for the active issue (commit includes only issue-relevant files).
-- [ ] 18. When committing: include issue number + name + link in the commit message; push after commit.
-- [ ] 19. When the bootstrap issue is done: request feature close (merge to `development`, push, delete feature branch).
+# Active Item
+
+## Parent
+[#1](https://github.com/pashute/binabase/issues/1) feature/simpleRun
+
+## Current
+[#9](https://github.com/pashute/binabase/issues/9) automated dev instructions and power-shell
+
+## Steps
+- [v] Create instruction files (commitAndPush, closeProjItem, closeFeature)
+- [v] Create PowerShell scripts (getUrl, getFeatureOpenIssues, getSubissues, etc.)
+- [v] Update instructions.md with corrections
+- [v] Rename getFeatureIssues.ps1 to getFeatureOpenIssues.ps1 with IterationName param
+- [ ] Commit and push changes
+- [ ] Close #9
+- [ ] Return to [#8](https://github.com/pashute/binabase/issues/8)
